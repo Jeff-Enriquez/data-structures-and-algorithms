@@ -11,6 +11,34 @@ from collections import deque
 
 from data_structures_and_algorithms.binary_trees.TreeNode import TreeNode
 
+def largest_value_in_each_level(root: TreeNode | None) -> list[int]:
+    """Return the largest value from each level of the tree.
+
+    This shows how to iterate one level at a time using the level-size
+    snapshot pattern with a queue.
+
+    Args:
+        root: The root node of the tree, or None for an empty tree.
+
+    Returns:
+        A list containing the largest value from each level of the tree.
+    """
+    if not root:
+        return []
+
+    deq: deque[TreeNode] = deque([root])
+    result: list[int] = []
+    while deq:
+        largest_value: int = deq[0].val
+        for _ in range(len(deq)):
+            node: TreeNode = deq.popleft()
+            largest_value = max(largest_value, node.val)
+            if node.left:
+                deq.append(node.left)
+            if node.right:
+                deq.append(node.right)
+        result.append(largest_value)
+    return result
 
 def breadth_first_search(root: TreeNode | None) -> list[int]:
     """Return the breadth-first traversal of a binary tree as a list of values.
@@ -24,14 +52,14 @@ def breadth_first_search(root: TreeNode | None) -> list[int]:
     if root is None:
         return []
 
-    queue: deque[TreeNode] = deque([root])
+    deq: deque[TreeNode] = deque([root])
     result: list[int] = []
-    while queue:
-        node = queue.popleft()
+    while deq:
+        node = deq.popleft()
         result.append(node.val)
         if node.left is not None:
-            queue.append(node.left)
+            deq.append(node.left)
         if node.right is not None:
-            queue.append(node.right)
+            deq.append(node.right)
 
     return result
