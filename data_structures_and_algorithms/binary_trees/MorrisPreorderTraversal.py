@@ -10,7 +10,7 @@ before returning, giving O(1) extra space.
 
 from __future__ import annotations
 
-from data_structures_and_algorithms.binary_trees.TreeNode import TreeNode
+from class_definitions.TreeNode import TreeNode
 
 
 def morris_preorder_traversal(root: TreeNode | None) -> None:

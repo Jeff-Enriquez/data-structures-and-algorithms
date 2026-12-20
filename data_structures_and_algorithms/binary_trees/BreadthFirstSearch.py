@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from collections import deque
 
-from data_structures_and_algorithms.binary_trees.TreeNode import TreeNode
+from class_definitions.TreeNode import TreeNode
 
 def largest_value_in_each_level(root: TreeNode | None) -> list[int]:
     """Return the largest value from each level of the tree.

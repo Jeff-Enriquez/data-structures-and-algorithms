@@ -7,7 +7,7 @@ order. A stack-based approach is used instead of recursion.
 
 from __future__ import annotations
 
-from data_structures_and_algorithms.binary_trees.TreeNode import TreeNode
+from class_definitions.TreeNode import TreeNode
 
 
 def inorder_traversal_iterative(root: TreeNode | None) -> list[int]:
