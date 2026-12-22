@@ -83,6 +83,7 @@ programming: state, recurrence, base cases, and order of execution.
 | `factorial_peter_borwein` | Factorial via prime factorization (Legendre's formula). |
 | `permutations` | Number of ways to arrange `r` of `n` items (nPr). |
 | `prime_decompose` | Decompose a number into its prime factors. |
+| `running_mean` | Calculate the running mean. |
 | `sieve_of_eratosthenes` | All primes up to a limit. |
 | `sum_of_arithmetic_series` | Sum of the first `n` terms of an arithmetic series. |
 | `sum_of_geometric_series` | Sum of the first `n` terms of a geometric series. |
