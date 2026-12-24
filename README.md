@@ -62,6 +62,8 @@ programming: state, recurrence, base cases, and order of execution.
 | `PostorderTraversalIterative` / `Recursive` | Graph DFS (postorder). |
 | `UnionFind` | Disjoint-set over a contiguous integer range. |
 | `UnionFindDict` | Disjoint-set over arbitrary hashable elements. |
+| `khans_algorithm` | Cycle detection in a directed graph via Kahn's algorithm. |
+| `three_color_dfs` | Cycle detection in a directed graph via three-color DFS. |
 
 ### `data_structures_and_algorithms/strings`
 
