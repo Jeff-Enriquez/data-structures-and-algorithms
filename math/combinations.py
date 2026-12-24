@@ -39,7 +39,7 @@ def combinations(n: int, r: int) -> int:
     if r > n:
         raise ValueError("r cannot be greater than n")
 
-    # nCr = nC(n - r): pick the smaller side to minimise the number of steps.
+    # nCr = nC(n - r): pick the smaller side to minimize the number of steps.
     k: int = min(r, n - r)
 
     result: int = 1

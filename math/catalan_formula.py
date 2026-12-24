@@ -35,6 +35,6 @@ def catalan_formula(n: int) -> int:
         raise ValueError("catalan numbers are undefined for negative indices")
 
     c: int = 1
-    for i in range(0, n):
+    for i in range(n):
         c = c * 2 * (2 * i + 1) // (i + 2)
     return c
