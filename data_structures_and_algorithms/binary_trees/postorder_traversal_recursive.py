@@ -7,7 +7,7 @@ order.
 
 from __future__ import annotations
 
-from class_definitions.TreeNode import TreeNode
+from class_definitions.tree_node import TreeNode
 
 
 def postorder_traversal_recursive(root: TreeNode | None) -> list[int]:

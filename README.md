@@ -26,7 +26,7 @@ Shared type definitions imported by the rest of the project.
 
 | Module | Description |
 |--------|-------------|
-| `TreeNode` | Node type used as input to the binary-tree traversals. |
+| `tree_node` | Node type used as input to the binary-tree traversals. |
 
 ### `data_structures_and_algorithms/binary_trees`
 
@@ -36,11 +36,11 @@ preorder, inorder, and postorder visit order.
 
 | Traversal | Iterative | Recursive | Morris |
 |-----------|-----------|-----------|--------|
-| Preorder  | `PreorderTraversalIterative` | `PreorderTraversalRecursive` | `MorrisPreorderTraversal` |
-| Inorder   | `InorderTraversalIterative` | `InorderTraversalRecursive` | `MorrisInorderTraversal` |
-| Postorder | `PostorderTraversalIterative` | `PostorderTraversalRecursive` | `MorrisPostorderTraversal` |
+| Preorder  | `preorder_traversal_iterative` | `preorder_traversal_recursive` | `morris_preorder_traversal` |
+| Inorder   | `inorder_traversal_iterative` | `inorder_traversal_recursive` | `morris_inorder_traversal` |
+| Postorder | `postorder_traversal_iterative` | `postorder_traversal_recursive` | `morris_postorder_traversal` |
 
-Also included: `BreadthFirstSearch` (level-order traversal and the
+Also included: `breadth_first_search` (level-order traversal and the
 largest-value-per-level pattern).
 
 ### `data_structures_and_algorithms/dynamic_programming`
@@ -56,12 +56,12 @@ programming: state, recurrence, base cases, and order of execution.
 
 | Module | Description |
 |--------|-------------|
-| `Graph` | Undirected graph as an adjacency list. |
-| `BreadthFirstSearch` | Level-by-level graph traversal. |
-| `PreorderTraversalIterative` / `Recursive` | Graph DFS (preorder). |
-| `PostorderTraversalIterative` / `Recursive` | Graph DFS (postorder). |
-| `UnionFind` | Disjoint-set over a contiguous integer range. |
-| `UnionFindDict` | Disjoint-set over arbitrary hashable elements. |
+| `graph` | Undirected graph as an adjacency list. |
+| `breadth_first_search` | Level-by-level graph traversal. |
+| `preorder_traversal_iterative` / `recursive` | Graph DFS (preorder). |
+| `postorder_traversal_iterative` / `recursive` | Graph DFS (postorder). |
+| `union_find` | Disjoint-set over a contiguous integer range. |
+| `union_find_dict` | Disjoint-set over arbitrary hashable elements. |
 | `khans_algorithm` | Cycle detection in a directed graph via Kahn's algorithm. |
 | `three_color_dfs` | Cycle detection in a directed graph via three-color DFS. |
 
@@ -99,8 +99,8 @@ programming: state, recurrence, base cases, and order of execution.
 Each module is self-contained and can be imported directly. For example:
 
 ```python
-from class_definitions.TreeNode import TreeNode
-from data_structures_and_algorithms.binary_trees.InorderTraversalIterative import (
+from class_definitions.tree_node import TreeNode
+from data_structures_and_algorithms.binary_trees.inorder_traversal_iterative import (
     inorder_traversal_iterative,
 )
 from math.sieve_of_eratosthenes import sieve_of_eratosthenes

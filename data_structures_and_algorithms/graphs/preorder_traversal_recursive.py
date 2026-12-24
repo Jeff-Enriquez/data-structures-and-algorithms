@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from collections.abc import Hashable
 
-from data_structures_and_algorithms.graphs.Graph import Graph
+from data_structures_and_algorithms.graphs.graph import Graph
 
 
 def preorder_traversal_recursive(graph: Graph, start: Hashable) -> list[Hashable]:

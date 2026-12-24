@@ -10,7 +10,7 @@ from __future__ import annotations
 from collections import deque
 from collections.abc import Hashable
 
-from data_structures_and_algorithms.graphs.Graph import Graph
+from data_structures_and_algorithms.graphs.graph import Graph
 
 
 def breadth_first_search(graph: Graph, start: Hashable) -> list[Hashable]:

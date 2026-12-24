@@ -8,7 +8,7 @@ order. A stack-based approach is used instead of recursion.
 
 from __future__ import annotations
 
-from class_definitions.TreeNode import TreeNode
+from class_definitions.tree_node import TreeNode
 
 
 def postorder_traversal_iterative(root: TreeNode | None) -> list[int]:
